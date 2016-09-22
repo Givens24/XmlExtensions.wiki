@@ -1,4 +1,4 @@
-# DynamicExcel Wiki
+# XmlExtensions Wiki
 * XmlExtensions A group of extensions for an **XmlDocument** that flatten, search, traverse and perform actions on the xml nodes.
 
 ***
