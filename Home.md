@@ -26,7 +26,7 @@ xmlDoc.FirstChild.TraverseXml(x =>
 ```
 
 ## FindElements
-* FindElements will return a collection of Xml nodes based on the where clause parameter that is passed in. The where class is a Func<XmlNode, bool>.
+* FindElements will return a collection of Xml nodes based on the where clause parameter that is passed in. The where class is a ```C#Func<XmlNode, bool>```.
 ```C#
 var xmlRequestInput = "<trip><route number=\"1\"><stop stopid=\"1\"><city>Apple Valley</city></stop><stop stopid=\"2\">" +<city>Plymouth</city><country>!*)</country></stop></route><route number=\"2\"><stop stopid=\"1\"><city>St. Paul</city>" +</stop><stop stopid=\"2\"><city>St. Cloud</city><country>US</country></stop></route></trip>";
 
@@ -48,7 +48,7 @@ var elementsFound = xmlDoc.FindElementsByAttributeValue("stopid", "2");
 ```
 
 ## FindElementsByAttributes
-* FindElementsByAttributes will return a collection of Xml nodes that meet the attribute where clause that is passed in. The where clause is a Func<XmlAttribute, bool>.
+* FindElementsByAttributes will return a collection of Xml nodes that meet the attribute where clause that is passed in. The where clause is a ```C#Func<XmlAttribute, bool>```.
 ```C#
 var xmlRequestInput = "<trip><route number=\"1\"><stop stopid=\"1\"><city>Apple Valley</city></stop><stop stopid=\"2\">" +<city>Plymouth</city><country>!*)</country></stop></route><route number=\"2\"><stop stopid=\"1\"><city>St. Paul</city>" +</stop><stop stopid=\"2\"><city>St. Cloud</city><country>US</country></stop></route></trip>";
 
@@ -59,7 +59,7 @@ var elementsFound = xmlDoc.FindElementsByAttributes(x => x.Name.ToLower().Equals
 ```
 
 ## RemoveElements
-* RemoveElements removes xml elements from an Xml document based on the where clause parameter passed in. The where clause is a Func<XmlNode, bool>.
+* RemoveElements removes xml elements from an Xml document based on the where clause parameter passed in. The where clause is a ```C#Func<XmlNode, bool>```.
 ```C#
 var xmlRequestInput = "<trip><route number=\"1\"><stop stopid=\"1\"><city>Apple Valley</city></stop><stop stopid=\"2\">" +<city>Plymouth</city><country>!*)</country></stop></route><route number=\"2\"><stop stopid=\"1\"><city>St. Paul</city>" +</stop><stop stopid=\"2\"><city>St. Cloud</city><country>US</country></stop></route></trip>";
 
