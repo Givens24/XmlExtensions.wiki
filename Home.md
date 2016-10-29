@@ -81,7 +81,7 @@ var allXmlNodesFlattened = xmlDoc.Flatten();
 ```
 
 ## AlphabetizeElementChildren
-* AlphabetizeElementChildren alphabetizes all the child elements inside of a particular element. The **whereExpression** parameter determines what element(s) children you want alphabetized.
+* AlphabetizeElementChildren alphabetizes all the child elements inside of a particular element. The **whereExpression** parameter determines what element's children you want alphabetized.
 ```C#
 var xml = "<shelf>" +
 "<book><title>Test Book 1</title><author>Judy Blume</author><copyright>2016</copyright></book>" +
